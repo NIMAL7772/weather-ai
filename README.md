@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -35,3 +36,6 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 ## we develop this fpr your personnel purpose if you want more feature mean gave idea about it we eargly waiting for it... 
+=======
+# weather-ai
+>>>>>>> b743d24256f6bf05230d5eafa091ce87ed3f63b2
